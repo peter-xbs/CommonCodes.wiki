@@ -1,7 +1,7 @@
 ## STEPS
 
 ### 个人用户创建
-原始ECS登录后，显示为root
+原始Ubuntu ECS登录后，显示为root
 ```
 adduser jc_peter
 ```
