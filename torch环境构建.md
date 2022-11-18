@@ -1,4 +1,23 @@
 ## STEPS
+
+### 个人用户创建
+原始ECS登录后，显示为root
+```
+adduser jc_peter
+```
+输入相应密码即可创建用户
+如若更换密码，切换至root用户
+```
+passwd jc_peter
+```
+更换密码即可
+
+### 虚拟环境创建
+下载anaconda.sh文件
+* 来源至网站https://repo.anaconda.com/archive/有全部历史版本
+运行sh文件即可安装
+接下来使用conda创建一个虚拟环境以供备用
+
 ### cuda/cudnn安装
 按照标准流程安装即可
 
