@@ -18,10 +18,10 @@ passwd jc_peter
 运行sh文件即可安装
 接下来使用conda创建一个虚拟环境以供备用
 
-### cuda/cudnn安装
+### CUDA/CUDNN安装
 按照标准流程安装即可
 
-### pytorch安装
+### Pytorch安装
 ---
 重点参考
 * https://pytorch.org/get-started/previous-versions/内的版本映射情况
