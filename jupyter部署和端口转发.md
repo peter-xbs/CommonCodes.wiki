@@ -35,6 +35,6 @@ spawn ssh -N -f -L localhost:port_local:localhost:port_server user@host
 expect "assword:"
 
 send "xxx\r"
-```
 
 interact
+```
