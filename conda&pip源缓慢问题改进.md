@@ -23,3 +23,8 @@ custom_channels:
 ```
 pip config set global.index-url https://pypi.tuna.tsinghua.edu.cn/simple
 ```
+
+#### 3. paddle安装
+```
+python -m pip install paddlepaddle -i https://mirror.baidu.com/pypi/simple
+```
