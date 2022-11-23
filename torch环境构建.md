@@ -14,7 +14,7 @@ passwd jc_peter
 
 ### 虚拟环境创建
 下载anaconda.sh文件
-* 来源至网站https://repo.anaconda.com/archive/有全部历史版本
+* 来源至网站https://repo.anaconda.com/archive/  有全部历史版本
 运行sh文件即可安装
 接下来使用conda创建一个虚拟环境以供备用
 
@@ -24,7 +24,7 @@ passwd jc_peter
 ### Pytorch安装
 ---
 重点参考
-* https://pytorch.org/get-started/previous-versions/内的版本映射情况
+* https://pytorch.org/get-started/previous-versions/  内的版本映射情况
 
 几点经验: 
 * conda安装比较缓慢，pip&wheel方式安装较为迅速
