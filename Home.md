@@ -11,6 +11,7 @@ Welcome to the CommonCodes wiki!
 
 ### 2.1 算法总结
 ### 2.2 实战Tricks
+* [how to build an Open-domain QA system](https://lilianweng.github.io/posts/2020-10-29-odqa/)
 
 ## 3. 环境&运维
 * [jupyter部署和端口转发](https://github.com/peter-xbs/CommonCodes/wiki/jupyter%E9%83%A8%E7%BD%B2%E5%92%8C%E7%AB%AF%E5%8F%A3%E8%BD%AC%E5%8F%91)
