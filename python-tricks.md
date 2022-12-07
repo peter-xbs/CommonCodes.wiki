@@ -1,7 +1,7 @@
 ### REF: Python高手之路
 
 #### python 获取函数内的变量名称
-```
+```shell
 python -c "from ab.keys.crypto import decrypt_to_memory; r=decrypt_to_memory.__code__.co_varnames;print(r)"
 ```
 #### python 第三方package制作经验【使用模板】
@@ -15,7 +15,7 @@ https://audreyr.gitbooks.io/new-library-sprint/content/index.html
 https://zhuanlan.zhihu.com/p/23086148
 ```
 #### Python获取第三方包源码
-```
+```shell
 python -c "from requests import get;import inspect;r=inspect.getsource(get);print(r)" 
 ```
 #### Python为用户设置资源限制方式
@@ -24,12 +24,12 @@ unlimit # 需admin权限的用户来设置其余用户的资源quota
 ```
 #### Python函数式编程
 ● map/filter
-```
+```python
 map(func, inp_list) # return generator
 filter(func, inp_list) # return generator
 ```
 ● first
-```
+```python
 from first import first
 import operator
 first([-1, 0, 1, 2], default=0, key=partial(operator.le, 0)) # return -1
@@ -63,12 +63,19 @@ data -> 用来存放其它类型的文件，如媒体文件
 
 #### Python必备标准库【不常用的部分补充】
 ● atexit 允许注册在程序退出时调用的函数
+
 ● bisect 为可排序的列表提供二分查找算法
+
 ● fnmatch 提供用于匹配Unix风格文件名模式的函数
+
 ● concurrent 提供异步计算
+
 ● sched 提供一个无须多线程的事件调度器
+
 ● select 提供对函数select()和poll()的访问，用于创建事件循环
+
 ● signal 提供用于处理POSIX信号的函数
+
 ● tempfile 提供用于创建临时文件和目录的函数
 
 #### Python管理API变化
@@ -76,11 +83,14 @@ data -> 用来存放其它类型的文件，如媒体文件
 旧接口不要立即删除，实际上，应该尽量长时间的保留旧接口。在维护成本实在太麻烦时再移除旧接口。
 API变化需记录：
 ● 新的接口
+
 ● 废除的旧接口
+
 ● 记录如何升级到新街口
+
 有两种方式
 1. warnings
-```
+```python
 import warnings
 
 class Car(object):
@@ -102,6 +112,7 @@ class Car(object):
         pass
 ```
 #### 打印统计表格信息
+```python
 # pip install PrettyTable
 import prettytable as pt
 tb = pt.PrettyTable()
@@ -113,7 +124,7 @@ for line in rows:
 # tb.border = False
 # tb.padding_width=2
 print(tb)
-
+```
 
 #### pandas数据特征分析
 
