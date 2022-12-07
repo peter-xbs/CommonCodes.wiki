@@ -37,9 +37,12 @@ Welcome to the CommonCodes wiki!
 * [因果科学和统计推断](https://github.com/peter-xbs/CommonCodes/wiki/%E5%9B%A0%E6%9E%9C%E7%A7%91%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E6%8E%A8%E6%96%AD)
 
 ## 5. 数学基础
-* [snomedct资源研究](https://github.com/peter-xbs/CommonCodes/wiki/snomedct%E8%B5%84%E6%BA%90%E7%A0%94%E7%A9%B6)
-
+* [条件概率公式](https://github.com/peter-xbs/CommonCodes/wiki/%E6%9D%A1%E4%BB%B6%E6%A6%82%E7%8E%87%E5%85%AC%E5%BC%8F)
 ## 6. 优秀第三方库集锦
 * [向量检索引擎faiss](https://github.com/peter-xbs/CommonCodes/wiki/%E5%90%91%E9%87%8F%E6%A3%80%E7%B4%A2%E5%BC%95%E6%93%8Efaiss)
 * [widedeep库](https://github.com/peter-xbs/CommonCodes/wiki/widedeep%E5%BA%93)
 * [pyserini检索库](https://github.com/peter-xbs/CommonCodes/wiki/pyserini%E6%A3%80%E7%B4%A2%E5%BA%93)
+
+## 7. 其它
+* [snomedct资源研究](https://github.com/peter-xbs/CommonCodes/wiki/snomedct%E8%B5%84%E6%BA%90%E7%A0%94%E7%A9%B6)
+
