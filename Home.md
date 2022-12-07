@@ -12,10 +12,16 @@ Welcome to the CommonCodes wiki!
 ## 2. 机器学习
 
 ### 2.1 算法总结
+* [bagging&boosting原理](https://github.com/peter-xbs/CommonCodes/wiki/bagging&boosting%E5%8E%9F%E7%90%86)
+* [时间序列分析](https://github.com/peter-xbs/CommonCodes/wiki/%E6%97%B6%E9%97%B4%E5%BA%8F%E5%88%97%E5%88%86%E6%9E%90)
+* [距离&相似度](https://github.com/peter-xbs/CommonCodes/wiki/%E8%B7%9D%E7%A6%BB&%E7%9B%B8%E4%BC%BC%E5%BA%A6)
+
 ### 2.2 实战Tricks
 * [CRF 使用](https://github.com/peter-xbs/CommonCodes/wiki/CRF--%E4%BD%BF%E7%94%A8)
 * [LDA主题模型实战](https://github.com/peter-xbs/CommonCodes/wiki/LDA%E4%B8%BB%E9%A2%98%E6%A8%A1%E5%9E%8B%E5%AE%9E%E6%88%98)
-## 3. 环境&运维
+* [决策树可视化](https://github.com/peter-xbs/CommonCodes/wiki/%E5%86%B3%E7%AD%96%E6%A0%91%E5%8F%AF%E8%A7%86%E5%8C%96)
+
+## 3. 环境&运维&开发工具总结
 * [jupyter部署和端口转发](https://github.com/peter-xbs/CommonCodes/wiki/jupyter%E9%83%A8%E7%BD%B2%E5%92%8C%E7%AB%AF%E5%8F%A3%E8%BD%AC%E5%8F%91)
 * [torch环境构建](https://github.com/peter-xbs/CommonCodes/wiki/torch%E7%8E%AF%E5%A2%83%E6%9E%84%E5%BB%BA)
 * [运维-压力测试](https://github.com/peter-xbs/CommonCodes/wiki/%E8%BF%90%E7%BB%B4%E6%B5%8B%E8%AF%95-%E5%8E%8B%E5%8A%9B%E6%B5%8B%E8%AF%95)
@@ -25,10 +31,15 @@ Welcome to the CommonCodes wiki!
 * [neo4j简易配置方案](https://github.com/peter-xbs/CommonCodes/wiki/neo4j%E7%AE%80%E6%98%93%E9%85%8D%E7%BD%AE%E6%96%B9%E6%A1%88)
 * [nginx简易实用](https://github.com/peter-xbs/CommonCodes/wiki/nginx%E7%AE%80%E6%98%93%E5%AE%9E%E7%94%A8)
 * [python tricks](https://github.com/peter-xbs/CommonCodes/wiki/python-tricks)
+* [规则引擎及使用](https://github.com/peter-xbs/CommonCodes/wiki/%E8%A7%84%E5%88%99%E5%BC%95%E6%93%8E%E5%8F%8A%E4%BD%BF%E7%94%A8)
+
 ## 4. 课程笔记
 * [因果科学和统计推断](https://github.com/peter-xbs/CommonCodes/wiki/%E5%9B%A0%E6%9E%9C%E7%A7%91%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E6%8E%A8%E6%96%AD)
 
-## 5. 优秀第三方库集锦
+## 5. 数学基础
+* [snomedct资源研究](https://github.com/peter-xbs/CommonCodes/wiki/snomedct%E8%B5%84%E6%BA%90%E7%A0%94%E7%A9%B6)
+
+## 6. 优秀第三方库集锦
 * [向量检索引擎faiss](https://github.com/peter-xbs/CommonCodes/wiki/%E5%90%91%E9%87%8F%E6%A3%80%E7%B4%A2%E5%BC%95%E6%93%8Efaiss)
 * [widedeep库](https://github.com/peter-xbs/CommonCodes/wiki/widedeep%E5%BA%93)
 * [pyserini检索库](https://github.com/peter-xbs/CommonCodes/wiki/pyserini%E6%A3%80%E7%B4%A2%E5%BA%93)
