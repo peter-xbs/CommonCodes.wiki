@@ -11,9 +11,10 @@ There are several versions of LSH-each utilizing different hash building and dis
 
 ● Random hyperplanes with dot-product and Hamming distance( WHICH is more commonly used and implemented in various popular libraries such as Faiss)
 
-* random-projection: 假设有n个哈希函数，M为k * n 矩阵，输入query为k维向量，哈希后k * M结果H= 1 *n向量，H1 = H > 0 --> H1为长度为n的binary向量如0110...
+* random-projection: 假设有n个哈希函数，M为k * n 矩阵，输入query为k维向量，哈希后k * M结果为H= 1 *n向量，二值化处理H1 = H > 0 最终得到--> H1为长度为n的binary向量如0110...
 
 * 下一步，LSH uses these values to create buckets-which will contain some reference back to our vectors. 
+
 buckets示例:
 ```
 {'1000': [0], '0110': [1, 2]}
