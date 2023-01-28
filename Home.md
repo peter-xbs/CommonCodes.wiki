@@ -32,6 +32,7 @@ Welcome to the CommonCodes wiki!
 * [nginx简易实用](https://github.com/peter-xbs/CommonCodes/wiki/nginx%E7%AE%80%E6%98%93%E5%AE%9E%E7%94%A8)
 * [python tricks](https://github.com/peter-xbs/CommonCodes/wiki/python-tricks)
 * [规则引擎及使用](https://github.com/peter-xbs/CommonCodes/wiki/%E8%A7%84%E5%88%99%E5%BC%95%E6%93%8E%E5%8F%8A%E4%BD%BF%E7%94%A8)
+* [windows开发环境配置](https://github.com/peter-xbs/CommonCodes/wiki/windows%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)
 
 ## 4. 课程笔记
 * [因果科学和统计推断](https://github.com/peter-xbs/CommonCodes/wiki/%E5%9B%A0%E6%9E%9C%E7%A7%91%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E6%8E%A8%E6%96%AD)
