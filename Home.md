@@ -34,6 +34,7 @@ Welcome to the CommonCodes wiki!
 * [规则引擎及使用](https://github.com/peter-xbs/CommonCodes/wiki/%E8%A7%84%E5%88%99%E5%BC%95%E6%93%8E%E5%8F%8A%E4%BD%BF%E7%94%A8)
 * [windows开发环境配置](https://github.com/peter-xbs/CommonCodes/wiki/windows%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)
 * [win10 wsl pycharm docker git环境构建](https://github.com/peter-xbs/CommonCodes/wiki/win10-wsl-pycharm-docker-git%E7%8E%AF%E5%A2%83%E6%9E%84%E5%BB%BA)
+* [dl虚拟环境搭建&GPU API镜像构建](https://github.com/peter-xbs/CommonCodes/wiki/dl%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA&GPU-API%E9%95%9C%E5%83%8F%E6%9E%84%E5%BB%BA)
 
 ## 4. 课程笔记
 * [因果科学和统计推断](https://github.com/peter-xbs/CommonCodes/wiki/%E5%9B%A0%E6%9E%9C%E7%A7%91%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E6%8E%A8%E6%96%AD)
