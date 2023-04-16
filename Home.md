@@ -20,6 +20,7 @@ Welcome to the CommonCodes wiki!
 * [CRF 使用](https://github.com/peter-xbs/CommonCodes/wiki/CRF--%E4%BD%BF%E7%94%A8)
 * [LDA主题模型实战](https://github.com/peter-xbs/CommonCodes/wiki/LDA%E4%B8%BB%E9%A2%98%E6%A8%A1%E5%9E%8B%E5%AE%9E%E6%88%98)
 * [决策树可视化](https://github.com/peter-xbs/CommonCodes/wiki/%E5%86%B3%E7%AD%96%E6%A0%91%E5%8F%AF%E8%A7%86%E5%8C%96)
+* [基于ab框架的redis缓存服务构建](https://github.com/peter-xbs/CommonCodes/wiki/%E5%9F%BA%E4%BA%8Eab%E6%A1%86%E6%9E%B6%E7%9A%84redis%E7%BC%93%E5%AD%98%E6%9C%8D%E5%8A%A1%E6%9E%84%E5%BB%BA)
 
 ## 3. 环境&运维&开发工具总结
 * [jupyter部署和端口转发](https://github.com/peter-xbs/CommonCodes/wiki/jupyter%E9%83%A8%E7%BD%B2%E5%92%8C%E7%AB%AF%E5%8F%A3%E8%BD%AC%E5%8F%91)
