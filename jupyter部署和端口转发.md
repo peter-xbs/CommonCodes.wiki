@@ -16,6 +16,20 @@ c.NotebookApp.allow_remote_access = True
 ```
 jupyter-notebook password 设置密码
 
+### jupyter设置虚拟环境
+激活虚拟环境
+* 执行安装Ipykernel
+```bash
+pip install ipykernel ipython
+```
+* 虚拟环境命名(显示在jupyter页面的名称)
+```bash
+ipython kernel install --user --name xxx
+```
+* 虚拟环境删除(将从Jupyter中移除显示)
+```
+jupyter kernelspec remove pytorch1.6
+```
 ### 远端jupyter运行
 ```
 jupyter-notebook --allow-root
