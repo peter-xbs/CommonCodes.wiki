@@ -21,7 +21,7 @@ Welcome to the CommonCodes wiki!
 * [CRF 使用](https://github.com/peter-xbs/CommonCodes/wiki/CRF--%E4%BD%BF%E7%94%A8)
 * [LDA主题模型实战](https://github.com/peter-xbs/CommonCodes/wiki/LDA%E4%B8%BB%E9%A2%98%E6%A8%A1%E5%9E%8B%E5%AE%9E%E6%88%98)
 * [决策树可视化](https://github.com/peter-xbs/CommonCodes/wiki/%E5%86%B3%E7%AD%96%E6%A0%91%E5%8F%AF%E8%A7%86%E5%8C%96)
-* [gradio & streamlit & dash可视化方案](https://github.com/peter-xbs/CommonCodes/wiki/gradio-&-streamlit-&-dash)
+
 
 
 ## 3. 环境&运维&开发工具总结
@@ -49,6 +49,7 @@ Welcome to the CommonCodes wiki!
 * [向量检索引擎faiss](https://github.com/peter-xbs/CommonCodes/wiki/%E5%90%91%E9%87%8F%E6%A3%80%E7%B4%A2%E5%BC%95%E6%93%8Efaiss)
 * [widedeep库](https://github.com/peter-xbs/CommonCodes/wiki/widedeep%E5%BA%93)
 * [pyserini检索库](https://github.com/peter-xbs/CommonCodes/wiki/pyserini%E6%A3%80%E7%B4%A2%E5%BA%93)
+* [gradio & streamlit & dash可视化方案](https://github.com/peter-xbs/CommonCodes/wiki/gradio-&-streamlit-&-dash)
 
 ## 7. 其它
 * [snomedct资源研究](https://github.com/peter-xbs/CommonCodes/wiki/snomedct%E8%B5%84%E6%BA%90%E7%A0%94%E7%A9%B6)
