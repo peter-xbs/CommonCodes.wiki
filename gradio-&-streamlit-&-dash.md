@@ -7,6 +7,8 @@
 * 中文文档参考：https://github.com/gradio-app/gradio/tree/main/readme_files/zh-cn#readme
 * demo示例：https://github.com/gradio-app/awesome-demos
 * B站学习视频: https://www.bilibili.com/video/BV1BN411w7Ub/?spm_id_from=333.337.search-card.all.click&vd_source=15dc73e130f0a4a16634ffdbdb12b429
+* text generateion web UI: https://github.com/oobabooga/text-generation-webui 
+  使用gradio框架，添加了HTML、markdown等功能，使得对话可视化效果更佳
 * 学习优先级：1
 
 ### 2. streamlit
