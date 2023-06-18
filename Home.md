@@ -21,6 +21,7 @@ Welcome to the CommonCodes wiki!
 * [CRF 使用](https://github.com/peter-xbs/CommonCodes/wiki/CRF--%E4%BD%BF%E7%94%A8)
 * [LDA主题模型实战](https://github.com/peter-xbs/CommonCodes/wiki/LDA%E4%B8%BB%E9%A2%98%E6%A8%A1%E5%9E%8B%E5%AE%9E%E6%88%98)
 * [决策树可视化](https://github.com/peter-xbs/CommonCodes/wiki/%E5%86%B3%E7%AD%96%E6%A0%91%E5%8F%AF%E8%A7%86%E5%8C%96)
+* [基于EasyOCR的OCR API构建](https://github.com/peter-xbs/CommonCodes/wiki/%E5%9F%BA%E4%BA%8EEasyOCR%E7%9A%84OCR-API%E6%9E%84%E5%BB%BA)
 
 
 
