@@ -26,4 +26,8 @@ for img in images:
     result = reader.readtext(np.asarray(img))
     break
 ```
-注意，pdf2image成功调用需要安装poppler，可参考：https://stackoverflow.com/questions/53481088/poppler-in-path-for-pdf2image
+注意，pdf2image成功调用需要安装poppler，
+* 可参考：https://stackoverflow.com/questions/53481088/poppler-in-path-for-pdf2image；
+* 也可参考：https://blog.csdn.net/qq_41982466/article/details/112192706
+* 推荐使用yum install poppler/poppler-utils
+最终成功运行！
