@@ -40,6 +40,7 @@ Welcome to the CommonCodes wiki!
 * [win10 wsl pycharm docker git环境构建](https://github.com/peter-xbs/CommonCodes/wiki/win10-wsl-pycharm-docker-git%E7%8E%AF%E5%A2%83%E6%9E%84%E5%BB%BA)
 * [dl虚拟环境搭建&GPU API镜像构建](https://github.com/peter-xbs/CommonCodes/wiki/dl%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA&GPU-API%E9%95%9C%E5%83%8F%E6%9E%84%E5%BB%BA)
 * [基于ab框架的redis缓存服务构建](https://github.com/peter-xbs/CommonCodes/wiki/%E5%9F%BA%E4%BA%8Eab%E6%A1%86%E6%9E%B6%E7%9A%84redis%E7%BC%93%E5%AD%98%E6%9C%8D%E5%8A%A1%E6%9E%84%E5%BB%BA)
+* [selenium chrome在Linux上的实践](https://github.com/peter-xbs/CommonCodes/wiki/selenium-chrome%E5%9C%A8Linux%E4%B8%8A%E7%9A%84%E5%AE%9E%E8%B7%B5)
 
 ## 4. 课程笔记
 * [因果科学和统计推断](https://github.com/peter-xbs/CommonCodes/wiki/%E5%9B%A0%E6%9E%9C%E7%A7%91%E5%AD%A6%E5%92%8C%E7%BB%9F%E8%AE%A1%E6%8E%A8%E6%96%AD)
