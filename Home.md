@@ -16,6 +16,7 @@ Welcome to the CommonCodes wiki!
 * [时间序列分析](https://github.com/peter-xbs/CommonCodes/wiki/%E6%97%B6%E9%97%B4%E5%BA%8F%E5%88%97%E5%88%86%E6%9E%90)
 * [距离&相似度](https://github.com/peter-xbs/CommonCodes/wiki/%E8%B7%9D%E7%A6%BB&%E7%9B%B8%E4%BC%BC%E5%BA%A6)
 * [字符串匹配第3方库罗列](https://github.com/peter-xbs/CommonCodes/wiki/%E5%AD%97%E7%AC%A6%E4%B8%B2%E5%8C%B9%E9%85%8D%E7%AC%AC3%E6%96%B9%E5%BA%93%E7%BD%97%E5%88%97)
+* [基于LSH执行数据去重策略](https://github.com/peter-xbs/CommonCodes/wiki/%E5%9F%BA%E4%BA%8ELSH%E6%89%A7%E8%A1%8C%E6%95%B0%E6%8D%AE%E5%8E%BB%E9%87%8D%E7%AD%96%E7%95%A5)
 
 ### 2.2 实战Tricks
 * [CRF 使用](https://github.com/peter-xbs/CommonCodes/wiki/CRF--%E4%BD%BF%E7%94%A8)
