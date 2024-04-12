@@ -57,3 +57,5 @@ Welcome to the CommonCodes wiki!
 ## 7. 其它
 * [snomedct资源研究](https://github.com/peter-xbs/CommonCodes/wiki/snomedct%E8%B5%84%E6%BA%90%E7%A0%94%E7%A9%B6)
 
+## 大模型相关
+* [vllm&fastchat实践技巧](https://github.com/peter-xbs/CommonCodes/wiki/vllm&fastchat%E5%AE%9E%E8%B7%B5%E6%8A%80%E5%B7%A7)
