@@ -52,3 +52,11 @@ send "xxx\r"
 
 interact
 ```
+
+### 含跳板机的端口转发
+HOST-A(local) --> Host-B(jump server) --> Host-C(GPU server)
+在本地终端运行下述命令即可打通隧道：
+```bash
+ssh -L<Port-A>:localhost:<Port-B> user@Host-B -t ssh -L<Port-B>:localhost:<Port-C> user@Host-C
+```
+或者vscode可以链通情况下也可
