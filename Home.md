@@ -61,3 +61,4 @@ Welcome to the CommonCodes wiki!
 ## 大模型相关
 * [vllm&fastchat实践技巧](https://github.com/peter-xbs/CommonCodes/wiki/vllm&fastchat%E5%AE%9E%E8%B7%B5%E6%8A%80%E5%B7%A7)
 * [改造fastchat默认gradio页面以支持系统指令输](https://github.com/peter-xbs/CommonCodes/wiki/%E6%94%B9%E9%80%A0fastchat%E9%BB%98%E8%AE%A4gradio%E9%A1%B5%E9%9D%A2%E4%BB%A5%E6%94%AF%E6%8C%81%E7%B3%BB%E7%BB%9F%E6%8C%87%E4%BB%A4%E8%BE%93%E5%85%A5)
+* [vllm & fastchat pipeline式搭建服务](https://github.com/peter-xbs/CommonCodes/wiki/vllm-&-fastchat-pipeline%E5%BC%8F%E6%90%AD%E5%BB%BA%E6%9C%8D%E5%8A%A1)
