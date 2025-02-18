@@ -27,6 +27,8 @@ vllm serve /gpfsprd/sunjiahui/Qwen2.5-14B --port 8000 --host 0.0.0.0  --tensor-p
 ## gradio_server启动
 使用自定义gradio_server.py，具体参考wiki对应页面脚本，执行下述命令
 ```
+python3 -m fastchat.serve.controller
+
 python3 gradio_server.py --register-api-endpoint-file api_endpoint.json
 ```
 
